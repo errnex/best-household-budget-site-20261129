@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>HomeLedger — The Alvarez Family Budget</title>
+<meta name="description" content="HomeLedger keeps one household's whole budget in one place: income and spending, category budgets, savings goals, bills and a monthly report.">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header class="topbar">
+  <div class="wrap topbar-in">
+    <a class="brand" href="#/" aria-label="HomeLedger home">
+      <span class="brand-mark" aria-hidden="true">$</span>
+      <span class="brand-text"><strong>HomeLedger</strong><small>household budget</small></span>
+    </a>
+    <div class="household">
+      <span class="hh-dot" aria-hidden="true"></span>
+      <span><strong>The Alvarez Family</strong><small>4 people · 12 Maple Street · November 2026</small></span>
+    </div>
+    <div class="month-switch" role="group" aria-label="Choose month">
+      <button id="month-prev" type="button" aria-label="Previous month">‹</button>
+      <span id="month-label">November 2026</span>
+      <button id="month-next" type="button" aria-label="Next month">›</button>
+    </div>
+  </div>
+  <nav class="mainnav" aria-label="Sections">
+    <div class="wrap">
+      <a href="#/" data-nav="dashboard">Dashboard</a>
+      <a href="#/transactions" data-nav="transactions">Transactions</a>
+      <a href="#/budgets" data-nav="budgets">Budgets</a>
+      <a href="#/goals" data-nav="goals">Savings goals</a>
+      <a href="#/bills" data-nav="bills">Bills &amp; recurring</a>
+      <a href="#/reports" data-nav="reports">Monthly report</a>
+    </div>
+  </nav>
+</header>
+
+<main class="wrap" id="view" aria-live="polite"></main>
+
+<footer class="wrap footer">
+  <p><strong>HomeLedger</strong> — every figure on this site is the Alvarez household's own budget data, stored only in this browser. Add a transaction, change a budget or mark a bill paid and the whole site updates.</p>
+  <p class="footer-links">
+    <a href="#/">Dashboard</a> · <a href="#/transactions">Transactions</a> · <a href="#/budgets">Budgets</a> ·
+    <a href="#/goals">Savings goals</a> · <a href="#/bills">Bills &amp; recurring</a> · <a href="#/reports">Monthly report</a>
+    · <button type="button" id="reset-data" class="linklike">Reset demo data</button>
+  </p>
+  <p class="fine">Made for the Alvarez family · November 2026 · Works offline — no account, no network, no fees.</p>
+</footer>
+
+<script src="app.js"></script>
+</body>
+</html>
